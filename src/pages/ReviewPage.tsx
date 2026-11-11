@@ -13,7 +13,7 @@ import { MarkWrongButton } from '@/components/MarkWrongButton'
 import { Button } from '@/components/ui/Button'
 import { cn } from '@/lib/cn'
 
-type Scope = 'all' | 'day'
+type Scope = 'all' | 'day' | 'mistakes'
 
 export function ReviewPage() {
   const [scope, setScope] = useState<Scope>('all')
@@ -23,7 +23,7 @@ export function ReviewPage() {
 
   const all = useAllVocabulary()
   const day = useWordsForDate(date)
-  const source = scope === 'all' ? all : day
+  const source = scope === 'day' ? day : all
 
   const ordered = useMemo(() => {
     if (!source) return undefined
@@ -56,14 +56,16 @@ export function ReviewPage() {
 
   const swipe = useSwipe(go)
 
-  const restart = () => {
-    mistakes.reset()
+  // In the "Mistakes" scope the deck is all words that are marked wrong when (re)starting.
+  const restart = (forScope: Scope = scope) => {
+    if (forScope === 'mistakes') mistakes.reviewMistakes(all)
+    else mistakes.reset()
     setIndex(0)
   }
 
   const changeScope = (next: Scope) => {
     setScope(next)
-    restart()
+    restart(next)
   }
 
   return (
@@ -74,6 +76,7 @@ export function ReviewPage() {
             [
               ['all', 'All words'],
               ['day', 'One day'],
+              ['mistakes', 'Mistakes'],
             ] as const
           ).map(([value, label]) => (
             <button
@@ -83,7 +86,7 @@ export function ReviewPage() {
               aria-checked={scope === value}
               onClick={() => changeScope(value)}
               className={cn(
-                'h-9 rounded-lg px-4 text-sm font-medium transition-colors',
+                'h-9 rounded-lg px-3 text-sm font-medium transition-colors',
                 scope === value ? 'bg-paper text-ink shadow-sm' : 'text-sage-700',
               )}
             >
@@ -137,7 +140,11 @@ export function ReviewPage() {
             </div>
             <p className="font-semibold">Nothing to review yet</p>
             <p className="mt-1 max-w-xs text-sm text-muted">
-              {scope === 'all' ? 'Add some words first, then come back here.' : 'There are no words saved for this day.'}
+              {scope === 'all'
+                ? 'Add some words first, then come back here.'
+                : scope === 'day'
+                  ? 'There are no words saved for this day.'
+                  : 'No words are marked wrong. Tap “Mark wrong” on a card to add it here.'}
             </p>
           </div>
         )}
@@ -145,7 +152,7 @@ export function ReviewPage() {
         {done && (
           <Celebration
             count={total}
-            onRestart={restart}
+            onRestart={() => restart()}
             mistakes={mistakes.mistakeCount}
             onReviewMistakes={() => {
               mistakes.reviewMistakes()
@@ -158,7 +165,7 @@ export function ReviewPage() {
           <>
             <div className="mb-3 flex items-center justify-between px-1 text-sm text-muted">
               <span data-testid="review-progress">
-                {mistakes.reviewingMistakes && 'Mistakes · '}
+                {mistakes.reviewingMistakes && scope !== 'mistakes' && 'Mistakes · '}
                 {current + 1} / {total}
               </span>
               <span>{formatShortDate(item.date)}</span>

@@ -18,6 +18,7 @@ const words = ['een', 'twee', 'drie'].map((dutch, i) => ({
 
 beforeEach(async () => {
   await db.vocabulary.clear()
+  await db.mistakes.clear()
   await db.vocabulary.bulkAdd(words)
 })
 
@@ -53,34 +54,46 @@ describe('ReviewPage', () => {
     expect(screen.getByTestId('review-progress')).toHaveTextContent('1 / 3')
   })
 
-  it('marks words wrong and reviews only those at the end', async () => {
+  it('marks words wrong, keeps the marks, and reviews only those', async () => {
     const user = userEvent.setup()
-    render(
+    const { unmount } = render(
       <MemoryRouter initialEntries={['/review']}>
         <App />
       </MemoryRouter>,
     )
     expect(await screen.findByText('een')).toBeInTheDocument()
     await user.click(screen.getByRole('button', { name: 'Mark wrong' }))
-    expect(screen.getByRole('button', { name: 'Marked wrong' })).toHaveAttribute('aria-pressed', 'true')
+    expect(await screen.findByRole('button', { name: 'Marked wrong' })).toHaveAttribute('aria-pressed', 'true')
 
     await user.click(screen.getByRole('button', { name: /next/i }))
     await user.click(screen.getByRole('button', { name: /next/i }))
     await user.click(screen.getByRole('button', { name: 'Mark wrong' }))
+    await screen.findByRole('button', { name: 'Marked wrong' })
     await user.click(screen.getByRole('button', { name: /next/i }))
 
     await user.click(screen.getByRole('button', { name: 'Review mistakes (2)' }))
     expect(screen.getByText('een')).toBeInTheDocument()
     expect(screen.getByTestId('review-progress')).toHaveTextContent('Mistakes · 1 / 2')
-    expect(screen.getByRole('button', { name: 'Mark wrong' })).toBeInTheDocument()
-
+    // Marks are kept; unmark the first one.
+    await user.click(screen.getByRole('button', { name: 'Marked wrong' }))
+    await screen.findByRole('button', { name: 'Mark wrong' })
     await user.click(screen.getByRole('button', { name: /next/i }))
     expect(screen.getByText('drie')).toBeInTheDocument()
     await user.click(screen.getByRole('button', { name: /next/i }))
-    // Nothing marked this time, so no mistakes button; Start again goes back to all words.
-    expect(screen.queryByRole('button', { name: /review mistakes/i })).not.toBeInTheDocument()
-    await user.click(screen.getByRole('button', { name: 'Start again' }))
-    expect(screen.getByTestId('review-progress')).toHaveTextContent('1 / 3')
+    expect(screen.getByRole('button', { name: 'Review mistakes (1)' })).toBeInTheDocument()
+    unmount()
+
+    // The mark survives leaving the page; the Mistakes scope shows only marked words.
+    render(
+      <MemoryRouter initialEntries={['/review']}>
+        <App />
+      </MemoryRouter>,
+    )
+    expect(await screen.findByText('een')).toBeInTheDocument()
+    await user.click(screen.getByRole('radio', { name: 'Mistakes' }))
+    expect(screen.getByText('drie')).toBeInTheDocument()
+    expect(screen.getByTestId('review-progress')).toHaveTextContent('1 / 1')
+    expect(screen.getByRole('button', { name: 'Marked wrong' })).toBeInTheDocument()
   })
 
   it('shuffles and can review a single day', async () => {

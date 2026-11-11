@@ -8,9 +8,16 @@ export interface BundledEntry {
   content: string
 }
 
+/** A word marked as wrong; it stays marked until it is unmarked. */
+export interface Mistake {
+  id: string
+  markedAt: string
+}
+
 export class WoordenboekDB extends Dexie {
   vocabulary!: EntityTable<Vocabulary, 'id'>
   bundled!: EntityTable<BundledEntry, 'id'>
+  mistakes!: EntityTable<Mistake, 'id'>
 
   constructor(name = 'mijn-woordenboek') {
     super(name)
@@ -20,6 +27,9 @@ export class WoordenboekDB extends Dexie {
     })
     this.version(2).stores({
       bundled: 'id',
+    })
+    this.version(3).stores({
+      mistakes: 'id',
     })
   }
 }
@@ -50,7 +60,19 @@ export async function updateVocabulary(
 }
 
 export async function deleteVocabulary(id: string, database: WoordenboekDB = db): Promise<void> {
-  await database.vocabulary.delete(id)
+  await database.transaction('rw', database.vocabulary, database.mistakes, async () => {
+    await database.vocabulary.delete(id)
+    await database.mistakes.delete(id)
+  })
+}
+
+export async function setMistake(id: string, marked: boolean, database: WoordenboekDB = db): Promise<void> {
+  if (marked) await database.mistakes.put({ id, markedAt: new Date().toISOString() })
+  else await database.mistakes.delete(id)
+}
+
+export async function getMistakeIds(database: WoordenboekDB = db): Promise<string[]> {
+  return database.mistakes.toCollection().primaryKeys()
 }
 
 export async function getWordsForDate(date: string, database: WoordenboekDB = db): Promise<Vocabulary[]> {

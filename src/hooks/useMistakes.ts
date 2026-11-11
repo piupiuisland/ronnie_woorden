@@ -1,15 +1,16 @@
 import { useMemo, useState } from 'react'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { getMistakeIds, setMistake } from '@/db/database'
 import type { Vocabulary } from '@/types/vocabulary'
 
-const NONE: ReadonlySet<string> = new Set()
-
 /**
- * Words marked as wrong during one run through a deck. `reviewMistakes()` narrows the deck to
- * the marked words (and clears the marks, so they can be marked again); `reset()` goes back to
- * the full deck. Marks only live in memory, for the current session.
+ * Words marked as wrong. Marks are saved and stay until the word is unmarked.
+ * `reviewMistakes()` narrows the deck to the words marked right now (a snapshot, so unmarking a
+ * card during the run doesn't make it jump away); `reset()` goes back to the full deck.
  */
 export function useMistakes(items: Vocabulary[] | undefined) {
-  const [marked, setMarked] = useState<ReadonlySet<string>>(NONE)
+  const markedIds = useLiveQuery(() => getMistakeIds(), [])
+  const marked = useMemo(() => new Set(markedIds ?? []), [markedIds])
   const [onlyIds, setOnlyIds] = useState<ReadonlySet<string> | null>(null)
 
   const deck = useMemo(
@@ -18,22 +19,13 @@ export function useMistakes(items: Vocabulary[] | undefined) {
   )
   const mistakeCount = deck?.filter((item) => marked.has(item.id)).length ?? 0
 
-  const toggle = (id: string) =>
-    setMarked((prev) => {
-      const next = new Set(prev)
-      if (!next.delete(id)) next.add(id)
-      return next
-    })
+  const toggle = (id: string) => void setMistake(id, !marked.has(id))
 
-  const reviewMistakes = () => {
-    setOnlyIds(marked)
-    setMarked(NONE)
-  }
+  /** Review the marked words of `from` (default: the current deck). */
+  const reviewMistakes = (from: Vocabulary[] | undefined = deck) =>
+    setOnlyIds(new Set((from ?? []).filter((item) => marked.has(item.id)).map((item) => item.id)))
 
-  const reset = () => {
-    setOnlyIds(null)
-    setMarked(NONE)
-  }
+  const reset = () => setOnlyIds(null)
 
   return {
     deck,
