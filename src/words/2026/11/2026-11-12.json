@@ -1,0 +1,72 @@
+[
+  {
+    "dutch": "de lepel",
+    "chinese": "勺子",
+    "image": "lepel.svg"
+  },
+  {
+    "dutch": "likt",
+    "chinese": "舔",
+    "image": "likt.svg"
+  },
+  {
+    "dutch": "het lam",
+    "chinese": "小羊羔",
+    "image": "lam.svg"
+  },
+  {
+    "dutch": "de bel",
+    "chinese": "铃铛",
+    "image": "bel.svg"
+  },
+  {
+    "dutch": "de kool",
+    "chinese": "卷心菜",
+    "image": "kool.svg"
+  },
+  {
+    "dutch": "het meel",
+    "chinese": "面粉",
+    "image": "meel.svg"
+  },
+  {
+    "dutch": "lek",
+    "chinese": "漏了、破了(有洞)",
+    "image": "lek.svg"
+  },
+  {
+    "dutch": "de keel",
+    "chinese": "喉咙",
+    "image": "keel.svg"
+  },
+  {
+    "dutch": "lees",
+    "chinese": "读、看(书)",
+    "image": "lees.svg"
+  },
+  {
+    "dutch": "kamt",
+    "chinese": "梳(头发)",
+    "image": "kamt.svg"
+  },
+  {
+    "dutch": "An mikt",
+    "chinese": "安在瞄准(mikt = 瞄准)",
+    "image": "mikt.svg"
+  },
+  {
+    "dutch": "tilt",
+    "chinese": "抬起、举起",
+    "image": "tilt.svg"
+  },
+  {
+    "dutch": "tikt",
+    "chinese": "轻拍、碰一下",
+    "image": "tikt.svg"
+  },
+  {
+    "dutch": "bakt",
+    "chinese": "煎、烤",
+    "image": "bakt.svg"
+  }
+]

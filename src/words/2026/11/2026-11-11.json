@@ -1,0 +1,67 @@
+[
+  {
+    "dutch": "de taart",
+    "chinese": "蛋糕",
+    "image": "taart.svg"
+  },
+  {
+    "dutch": "de tien",
+    "chinese": "十",
+    "image": "tien.svg"
+  },
+  {
+    "dutch": "de kroon",
+    "chinese": "王冠",
+    "image": "kroon.svg"
+  },
+  {
+    "dutch": "de kers",
+    "chinese": "樱桃",
+    "image": "kers.svg"
+  },
+  {
+    "dutch": "de room",
+    "chinese": "奶油",
+    "image": "room.svg"
+  },
+  {
+    "dutch": "de kaars",
+    "chinese": "蜡烛",
+    "image": "kaars.svg"
+  },
+  {
+    "dutch": "de staart",
+    "chinese": "尾巴",
+    "image": "staart.svg"
+  },
+  {
+    "dutch": "het mes",
+    "chinese": "刀",
+    "image": "mes.svg"
+  },
+  {
+    "dutch": "de bes",
+    "chinese": "浆果(比如蓝莓)",
+    "image": "bes.svg"
+  },
+  {
+    "dutch": "de roos",
+    "chinese": "玫瑰",
+    "image": "roos.svg"
+  },
+  {
+    "dutch": "het vlees",
+    "chinese": "肉",
+    "image": "vlees.svg"
+  },
+  {
+    "dutch": "de fles",
+    "chinese": "瓶子",
+    "image": "fles.svg"
+  },
+  {
+    "dutch": "het glas",
+    "chinese": "玻璃杯",
+    "image": "glas.svg"
+  }
+]

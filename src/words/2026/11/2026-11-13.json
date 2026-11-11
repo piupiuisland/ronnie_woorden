@@ -1,0 +1,67 @@
+[
+  {
+    "dutch": "de put",
+    "chinese": "水井",
+    "image": "put.svg"
+  },
+  {
+    "dutch": "de gum",
+    "chinese": "橡皮",
+    "image": "gum.svg"
+  },
+  {
+    "dutch": "de vrouw",
+    "chinese": "女人、妻子",
+    "image": "vrouw.svg"
+  },
+  {
+    "dutch": "de rups",
+    "chinese": "毛毛虫",
+    "image": "rups.svg"
+  },
+  {
+    "dutch": "de muts",
+    "chinese": "(冬天的)毛线帽",
+    "image": "muts.svg"
+  },
+  {
+    "dutch": "de rode kool",
+    "chinese": "紫甘蓝",
+    "image": "rodekool.svg"
+  },
+  {
+    "dutch": "de lus",
+    "chinese": "圈、绳圈",
+    "image": "lus.svg"
+  },
+  {
+    "dutch": "de nul",
+    "chinese": "零",
+    "image": "nul.svg"
+  },
+  {
+    "dutch": "sust",
+    "chinese": "哄、安抚(让人安静)",
+    "image": "sust.svg"
+  },
+  {
+    "dutch": "bukt",
+    "chinese": "弯腰",
+    "image": "bukt.svg"
+  },
+  {
+    "dutch": "kust",
+    "chinese": "亲吻",
+    "image": "kust.svg"
+  },
+  {
+    "dutch": "belt",
+    "chinese": "打电话",
+    "image": "belt.svg"
+  },
+  {
+    "dutch": "Lies lust biet",
+    "chinese": "莉丝爱吃甜菜根(lust = 爱吃,de biet = 甜菜根)",
+    "image": "biet.svg"
+  }
+]

@@ -2,6 +2,6 @@
 <path d="M80 52 C80 38 84 28 92 20" fill="none"/>
 <path d="M88 26 C104 14 124 18 132 30 C116 38 98 36 88 26 Z"/>
 <path d="M80 52 L56 78 M80 52 L80 84 M80 52 L106 76" fill="none" stroke-width="3"/>
-<circle cx="54" cy="96" r="20"/><circle cx="106" cy="94" r="20"/><circle cx="80" cy="112" r="22"/>
+<circle cx="54" cy="96" r="20" fill="#b9c8e8"/><circle cx="106" cy="94" r="20" fill="#b9c8e8"/><circle cx="80" cy="112" r="22" fill="#b9c8e8"/>
 <path d="M46 88 a6 6 0 0 1 6 -4 M98 86 a6 6 0 0 1 6 -4 M72 104 a6 6 0 0 1 6 -4" fill="none" stroke-width="3"/>
 </svg>
