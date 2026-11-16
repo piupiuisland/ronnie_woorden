@@ -1,0 +1,67 @@
+[
+  {
+    "dutch": "de lip",
+    "chinese": "嘴唇",
+    "image": "lip.svg"
+  },
+  {
+    "dutch": "de mok",
+    "chinese": "马克杯",
+    "image": "mok.svg"
+  },
+  {
+    "dutch": "de mol",
+    "chinese": "鼹鼠",
+    "image": "mol.svg"
+  },
+  {
+    "dutch": "het pak",
+    "chinese": "一盒、一包(比如 een pak melk 一盒牛奶)",
+    "image": "pak.svg"
+  },
+  {
+    "dutch": "het bot",
+    "chinese": "骨头",
+    "image": "bot.svg"
+  },
+  {
+    "dutch": "de pap",
+    "chinese": "粥、麦片糊",
+    "image": "pap.svg"
+  },
+  {
+    "dutch": "het sop",
+    "chinese": "肥皂水",
+    "image": "sop.svg"
+  },
+  {
+    "dutch": "de pot",
+    "chinese": "罐子",
+    "image": "pot.svg"
+  },
+  {
+    "dutch": "de drop",
+    "chinese": "甘草糖(荷兰黑糖)",
+    "image": "drop.svg"
+  },
+  {
+    "dutch": "roet in een pan",
+    "chinese": "锅里有煤灰(het roet = 煤灰、烟灰)",
+    "image": "roet.svg"
+  },
+  {
+    "dutch": "de poes",
+    "chinese": "猫、小猫",
+    "image": "poes.svg"
+  },
+  {
+    "dutch": "het snoepje",
+    "chinese": "糖果",
+    "image": "snoepje.svg"
+  },
+  {
+    "dutch": "het koekje",
+    "chinese": "饼干",
+    "image": "koekje.svg"
+  }
+]

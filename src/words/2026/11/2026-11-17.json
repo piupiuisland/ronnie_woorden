@@ -1,0 +1,72 @@
+[
+  {
+    "dutch": "de haan",
+    "chinese": "公鸡",
+    "image": "haan.svg"
+  },
+  {
+    "dutch": "het hok",
+    "chinese": "(动物的)窝、笼子",
+    "image": "hok.svg"
+  },
+  {
+    "dutch": "het hondenhok",
+    "chinese": "狗窝(小狗的房子)",
+    "image": "hondenhok.svg"
+  },
+  {
+    "dutch": "het hek",
+    "chinese": "栅栏、围栏",
+    "image": "hek.svg"
+  },
+  {
+    "dutch": "het haar",
+    "chinese": "头发",
+    "image": "haar.svg"
+  },
+  {
+    "dutch": "het bord",
+    "chinese": "盘子",
+    "image": "bord.svg"
+  },
+  {
+    "dutch": "de strohoed",
+    "chinese": "草帽",
+    "image": "strohoed.svg"
+  },
+  {
+    "dutch": "de helm",
+    "chinese": "头盔",
+    "image": "helm.svg"
+  },
+  {
+    "dutch": "de hak",
+    "chinese": "鞋跟(高跟鞋)",
+    "image": "hak.svg"
+  },
+  {
+    "dutch": "de haak",
+    "chinese": "钩子",
+    "image": "haak.svg"
+  },
+  {
+    "dutch": "de haas",
+    "chinese": "野兔",
+    "image": "haas.svg"
+  },
+  {
+    "dutch": "de hap",
+    "chinese": "一口(咬一口)",
+    "image": "hap.svg"
+  },
+  {
+    "dutch": "het hol",
+    "chinese": "(动物的)洞、窝",
+    "image": "hol.svg"
+  },
+  {
+    "dutch": "de hut",
+    "chinese": "小屋、棚屋",
+    "image": "hut.svg"
+  }
+]

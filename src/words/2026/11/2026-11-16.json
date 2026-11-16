@@ -1,0 +1,72 @@
+[
+  {
+    "dutch": "de loep",
+    "chinese": "放大镜",
+    "image": "loep.svg"
+  },
+  {
+    "dutch": "de boer",
+    "chinese": "农民",
+    "image": "boer.svg"
+  },
+  {
+    "dutch": "het doel",
+    "chinese": "球门(也有「目标」的意思)",
+    "image": "doel.svg"
+  },
+  {
+    "dutch": "de soep",
+    "chinese": "汤",
+    "image": "soep.svg"
+  },
+  {
+    "dutch": "de doek",
+    "chinese": "布",
+    "image": "doek.svg"
+  },
+  {
+    "dutch": "de koe",
+    "chinese": "奶牛",
+    "image": "koe.svg"
+  },
+  {
+    "dutch": "de klok",
+    "chinese": "钟",
+    "image": "klok.svg"
+  },
+  {
+    "dutch": "ik maak soep",
+    "chinese": "我做汤",
+    "image": "kookt.svg"
+  },
+  {
+    "dutch": "bak de koek",
+    "chinese": "烤蛋糕(de koek = 饼、蛋糕)",
+    "image": "bakkoek.svg"
+  },
+  {
+    "dutch": "het blik",
+    "chinese": "罐头",
+    "image": "blik.svg"
+  },
+  {
+    "dutch": "de hap",
+    "chinese": "一口(咬一口)",
+    "image": "hap.svg"
+  },
+  {
+    "dutch": "de ham",
+    "chinese": "火腿",
+    "image": "ham.svg"
+  },
+  {
+    "dutch": "heet",
+    "chinese": "烫、很热",
+    "image": "heet.svg"
+  },
+  {
+    "dutch": "de haan",
+    "chinese": "公鸡",
+    "image": "haan.svg"
+  }
+]

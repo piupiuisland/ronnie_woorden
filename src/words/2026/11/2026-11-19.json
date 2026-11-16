@@ -1,0 +1,37 @@
+[
+  {
+    "dutch": "Tim is op reis",
+    "chinese": "Tim 去旅行了(op reis = 去旅行)",
+    "image": "reis.svg"
+  },
+  {
+    "dutch": "lek",
+    "chinese": "漏了、破了(有洞)",
+    "image": "lek.svg"
+  },
+  {
+    "dutch": "het brood",
+    "chinese": "面包",
+    "image": "brood.svg"
+  },
+  {
+    "dutch": "dun",
+    "chinese": "薄、细",
+    "image": "dun.svg"
+  },
+  {
+    "dutch": "de peen is dun",
+    "chinese": "胡萝卜很细",
+    "image": "dunnepeen.svg"
+  },
+  {
+    "dutch": "ik hak de peen",
+    "chinese": "我切胡萝卜(hakken = 剁、切)",
+    "image": "hakpeen.svg"
+  },
+  {
+    "dutch": "buk",
+    "chinese": "弯腰!(bukken 的命令式)",
+    "image": "bukt.svg"
+  }
+]

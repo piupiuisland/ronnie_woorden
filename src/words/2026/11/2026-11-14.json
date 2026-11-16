@@ -1,0 +1,72 @@
+[
+  {
+    "dutch": "de biet",
+    "chinese": "甜菜根",
+    "image": "biet.svg"
+  },
+  {
+    "dutch": "de boon",
+    "chinese": "豆子",
+    "image": "boon.svg"
+  },
+  {
+    "dutch": "leest een boek",
+    "chinese": "读一本书(leest = 读)",
+    "image": "lees.svg"
+  },
+  {
+    "dutch": "kookt",
+    "chinese": "煮、做饭",
+    "image": "kookt.svg"
+  },
+  {
+    "dutch": "de dop",
+    "chinese": "盖子、瓶盖",
+    "image": "dop.svg"
+  },
+  {
+    "dutch": "de pot",
+    "chinese": "罐子",
+    "image": "pot.svg"
+  },
+  {
+    "dutch": "de kom",
+    "chinese": "碗",
+    "image": "kom.svg"
+  },
+  {
+    "dutch": "de rok",
+    "chinese": "裙子",
+    "image": "rok.svg"
+  },
+  {
+    "dutch": "het sap",
+    "chinese": "果汁",
+    "image": "sap.svg"
+  },
+  {
+    "dutch": "de peen",
+    "chinese": "胡萝卜",
+    "image": "peen.svg"
+  },
+  {
+    "dutch": "de pan",
+    "chinese": "锅",
+    "image": "pan.svg"
+  },
+  {
+    "dutch": "de kip",
+    "chinese": "鸡、母鸡",
+    "image": "kaat.svg"
+  },
+  {
+    "dutch": "de som",
+    "chinese": "算术题(加法)",
+    "image": "som.svg"
+  },
+  {
+    "dutch": "de lip",
+    "chinese": "嘴唇",
+    "image": "lip.svg"
+  }
+]
