@@ -1,0 +1,72 @@
+[
+  {
+    "dutch": "de wip",
+    "chinese": "跷跷板",
+    "image": "wip.svg"
+  },
+  {
+    "dutch": "het wiel",
+    "chinese": "轮子",
+    "image": "wiel.svg"
+  },
+  {
+    "dutch": "de walvis",
+    "chinese": "鲸鱼",
+    "image": "walvis.svg"
+  },
+  {
+    "dutch": "de sok",
+    "chinese": "袜子",
+    "image": "sok.svg"
+  },
+  {
+    "dutch": "de worst",
+    "chinese": "香肠",
+    "image": "worst.svg"
+  },
+  {
+    "dutch": "de worm",
+    "chinese": "虫子、蚯蚓",
+    "image": "worm.svg"
+  },
+  {
+    "dutch": "de vork",
+    "chinese": "叉子",
+    "image": "vork.svg"
+  },
+  {
+    "dutch": "het web",
+    "chinese": "蜘蛛网(也叫 het spinnenweb)",
+    "image": "web.svg"
+  },
+  {
+    "dutch": "de jas",
+    "chinese": "外套、大衣",
+    "image": "jas.svg"
+  },
+  {
+    "dutch": "wit",
+    "chinese": "白色",
+    "image": "wit.svg"
+  },
+  {
+    "dutch": "de wol",
+    "chinese": "毛线、羊毛",
+    "image": "wol.svg"
+  },
+  {
+    "dutch": "was",
+    "chinese": "洗(ik was = 我洗;hij wast = 他洗)",
+    "image": "was.svg"
+  },
+  {
+    "dutch": "de wei",
+    "chinese": "草地、牧场",
+    "image": "wei.svg"
+  },
+  {
+    "dutch": "de want",
+    "chinese": "连指手套(五指手套是 de handschoen)",
+    "image": "want.svg"
+  }
+]
