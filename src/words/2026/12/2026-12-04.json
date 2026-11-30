@@ -1,0 +1,82 @@
+[
+  {
+    "dutch": "de riem",
+    "chinese": "皮带、腰带",
+    "image": "riem.svg"
+  },
+  {
+    "dutch": "de biet",
+    "chinese": "甜菜根",
+    "image": "biet.svg"
+  },
+  {
+    "dutch": "de reus",
+    "chinese": "巨人",
+    "image": "reus.svg"
+  },
+  {
+    "dutch": "ik kreun",
+    "chinese": "我呻吟、哼哼(疼的时候发出的声音)",
+    "image": "kreun.svg"
+  },
+  {
+    "dutch": "de laars",
+    "chinese": "靴子",
+    "image": "laars.svg"
+  },
+  {
+    "dutch": "paars",
+    "chinese": "紫色",
+    "image": "paars.svg"
+  },
+  {
+    "dutch": "de kraal",
+    "chinese": "珠子(串项链的)",
+    "image": "kraal.svg"
+  },
+  {
+    "dutch": "de kerk",
+    "chinese": "教堂",
+    "image": "kerk.svg"
+  },
+  {
+    "dutch": "de kist",
+    "chinese": "箱子、木箱",
+    "image": "kist.svg"
+  },
+  {
+    "dutch": "het nest",
+    "chinese": "鸟窝",
+    "image": "nest.svg"
+  },
+  {
+    "dutch": "de hark",
+    "chinese": "耙子",
+    "image": "hark.svg"
+  },
+  {
+    "dutch": "de stoep",
+    "chinese": "人行道",
+    "image": "stoep.svg"
+  },
+  {
+    "dutch": "de broek",
+    "chinese": "裤子",
+    "image": "broek.svg"
+  },
+  {
+    "dutch": "loop op de stoep",
+    "chinese": "走在人行道上",
+    "image": "loopstoep.svg"
+  },
+  {
+    "dutch": "sta in de sloot",
+    "chinese": "站在水沟里(de sloot = 水沟)",
+    "image": "sloot.svg"
+  },
+  {
+    "dutch": "fel",
+    "chinese": "刺眼的、很亮的(也有「凶、猛烈」的意思)",
+    "image": "fel.svg"
+  }
+]

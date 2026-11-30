@@ -1,0 +1,77 @@
+[
+  {
+    "dutch": "de neus",
+    "chinese": "鼻子",
+    "image": "neus.svg"
+  },
+  {
+    "dutch": "de geur",
+    "chinese": "气味、香味",
+    "image": "geur.svg"
+  },
+  {
+    "dutch": "leuk",
+    "chinese": "好玩、有趣、不错",
+    "image": "leuk.svg"
+  },
+  {
+    "dutch": "Teun",
+    "chinese": "Teun(男孩的名字)",
+    "image": "teun.svg"
+  },
+  {
+    "dutch": "het potlood",
+    "chinese": "铅笔",
+    "image": "potlood.svg"
+  },
+  {
+    "dutch": "de beugel",
+    "chinese": "牙套",
+    "image": "beugel.svg"
+  },
+  {
+    "dutch": "het stuur",
+    "chinese": "(自行车的)车把",
+    "image": "stuur.svg"
+  },
+  {
+    "dutch": "de neushoorn",
+    "chinese": "犀牛(neus 鼻子 + hoorn 角)",
+    "image": "neushoorn.svg"
+  },
+  {
+    "dutch": "de keuken",
+    "chinese": "厨房",
+    "image": "keuken.svg"
+  },
+  {
+    "dutch": "de meeuw",
+    "chinese": "海鸥",
+    "image": "meeuw.svg"
+  },
+  {
+    "dutch": "de sleutel",
+    "chinese": "钥匙",
+    "image": "sleutel.svg"
+  },
+  {
+    "dutch": "de deuk",
+    "chinese": "凹痕、瘪进去的地方",
+    "image": "deuk.svg"
+  },
+  {
+    "dutch": "de beuk",
+    "chinese": "山毛榉(一种树)",
+    "image": "beuk.svg"
+  },
+  {
+    "dutch": "de heup",
+    "chinese": "屁股两边、胯部、髋部",
+    "image": "heup.svg"
+  },
+  {
+    "dutch": "ik weeg",
+    "chinese": "我称体重(wegen = 称)",
+    "image": "weeg.svg"
+  }
+]

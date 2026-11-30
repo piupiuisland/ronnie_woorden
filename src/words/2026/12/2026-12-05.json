@@ -1,0 +1,82 @@
+[
+  {
+    "dutch": "lief",
+    "chinese": "可爱的、亲切的、乖",
+    "image": "lief.svg"
+  },
+  {
+    "dutch": "gaaf",
+    "chinese": "酷、很棒",
+    "image": "gaaf.svg"
+  },
+  {
+    "dutch": "de fiets",
+    "chinese": "自行车",
+    "image": "fiets.svg"
+  },
+  {
+    "dutch": "de dief",
+    "chinese": "小偷",
+    "image": "dief.svg"
+  },
+  {
+    "dutch": "elf",
+    "chinese": "十一(11)",
+    "image": "elf.svg"
+  },
+  {
+    "dutch": "de fles",
+    "chinese": "瓶子",
+    "image": "fles.svg"
+  },
+  {
+    "dutch": "de blokfluit",
+    "chinese": "竖笛",
+    "image": "blokfluit.svg"
+  },
+  {
+    "dutch": "de brief",
+    "chinese": "信",
+    "image": "brief.svg"
+  },
+  {
+    "dutch": "de golf",
+    "chinese": "海浪、波浪",
+    "image": "golf.svg"
+  },
+  {
+    "dutch": "de wolf",
+    "chinese": "狼",
+    "image": "wolf.svg"
+  },
+  {
+    "dutch": "Saar geeft",
+    "chinese": "Saar 给(送东西)",
+    "image": "geeft.svg"
+  },
+  {
+    "dutch": "de friet",
+    "chinese": "薯条",
+    "image": "friet.svg"
+  },
+  {
+    "dutch": "fijn",
+    "chinese": "好、舒服、开心",
+    "image": "fijn.svg"
+  },
+  {
+    "dutch": "het hek",
+    "chinese": "栅栏、围栏",
+    "image": "hek.svg"
+  },
+  {
+    "dutch": "de staf",
+    "chinese": "权杖(Sinterklaas 拿的那根)",
+    "image": "staf.svg"
+  },
+  {
+    "dutch": "geef",
+    "chinese": "给(ik geef = 我给)",
+    "image": "geef.svg"
+  }
+]

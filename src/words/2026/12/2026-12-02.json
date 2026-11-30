@@ -1,0 +1,77 @@
+[
+  {
+    "dutch": "ik glij",
+    "chinese": "我滑下来(glijden = 滑;滑梯叫 de glijbaan)",
+    "image": "glij.svg"
+  },
+  {
+    "dutch": "de weg",
+    "chinese": "路",
+    "image": "weg.svg"
+  },
+  {
+    "dutch": "het glas",
+    "chinese": "玻璃杯",
+    "image": "glas.svg"
+  },
+  {
+    "dutch": "de rug",
+    "chinese": "背、后背",
+    "image": "rug.svg"
+  },
+  {
+    "dutch": "de gum",
+    "chinese": "橡皮",
+    "image": "gum.svg"
+  },
+  {
+    "dutch": "het oog",
+    "chinese": "眼睛",
+    "image": "oog.svg"
+  },
+  {
+    "dutch": "de mug",
+    "chinese": "蚊子",
+    "image": "mug.svg"
+  },
+  {
+    "dutch": "het gat",
+    "chinese": "洞(裤子破了个洞)",
+    "image": "gat.svg"
+  },
+  {
+    "dutch": "ik lig",
+    "chinese": "我躺着",
+    "image": "lig.svg"
+  },
+  {
+    "dutch": "ik gil",
+    "chinese": "我尖叫",
+    "image": "gil.svg"
+  },
+  {
+    "dutch": "de big",
+    "chinese": "小猪",
+    "image": "big.svg"
+  },
+  {
+    "dutch": "het giet",
+    "chinese": "下大雨、倾盆大雨",
+    "image": "regen.svg"
+  },
+  {
+    "dutch": "een gat in het gaas",
+    "chinese": "铁丝网上的一个洞(het gaas = 铁丝网、纱网)",
+    "image": "gaas.svg"
+  },
+  {
+    "dutch": "ik kus Giel",
+    "chinese": "我亲 Giel(Giel 是一只小兔子)",
+    "image": "kus.svg"
+  },
+  {
+    "dutch": "de deur",
+    "chinese": "门",
+    "image": "deur.svg"
+  }
+]
