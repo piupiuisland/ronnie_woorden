@@ -1,0 +1,77 @@
+[
+  {
+    "dutch": "het feest",
+    "chinese": "派对、节日(Eef geeft een feest = Eef 开派对)",
+    "image": "feest.svg"
+  },
+  {
+    "dutch": "de kleur",
+    "chinese": "颜色",
+    "image": "kleur.svg"
+  },
+  {
+    "dutch": "de kurk",
+    "chinese": "软木塞",
+    "image": "kurk.svg"
+  },
+  {
+    "dutch": "Eef",
+    "chinese": "Eef(书里的人物名字)",
+    "image": "eef.svg"
+  },
+  {
+    "dutch": "stap af",
+    "chinese": "下车(从自行车上下来)",
+    "image": "stapaf.svg"
+  },
+  {
+    "dutch": "roept",
+    "chinese": "喊、叫(roept Eef = Eef 喊道)",
+    "image": "roept.svg"
+  },
+  {
+    "dutch": "smaakt",
+    "chinese": "好吃(dat smaakt = 真好吃)",
+    "image": "smaakt.svg"
+  },
+  {
+    "dutch": "snel",
+    "chinese": "快",
+    "image": "snel.svg"
+  },
+  {
+    "dutch": "gaap",
+    "chinese": "打哈欠(ik gaap = 我打哈欠)",
+    "image": "gaap.svg"
+  },
+  {
+    "dutch": "meest",
+    "chinese": "最多",
+    "image": "meest.svg"
+  },
+  {
+    "dutch": "al",
+    "chinese": "已经",
+    "image": "al.svg"
+  },
+  {
+    "dutch": "heeft",
+    "chinese": "有(Eef heeft een bal = Eef 有一个球)",
+    "image": "heeft.svg"
+  },
+  {
+    "dutch": "de bel",
+    "chinese": "铃铛",
+    "image": "bel.svg"
+  },
+  {
+    "dutch": "de taart",
+    "chinese": "蛋糕",
+    "image": "taart.svg"
+  },
+  {
+    "dutch": "de hap",
+    "chinese": "一口(ik neem een hap = 我咬一口)",
+    "image": "hap.svg"
+  }
+]

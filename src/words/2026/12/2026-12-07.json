@@ -1,0 +1,77 @@
+[
+  {
+    "dutch": "gaaf",
+    "chinese": "酷、很棒",
+    "image": "gaaf.svg"
+  },
+  {
+    "dutch": "geeft",
+    "chinese": "给(Eef geeft me taart = Eef 给我蛋糕)",
+    "image": "geeft.svg"
+  },
+  {
+    "dutch": "lief",
+    "chinese": "可爱的、亲切的、乖",
+    "image": "lief.svg"
+  },
+  {
+    "dutch": "Paul",
+    "chinese": "Paul(书里的人物名字)",
+    "image": "paul.svg"
+  },
+  {
+    "dutch": "de kleur",
+    "chinese": "颜色",
+    "image": "kleur.svg"
+  },
+  {
+    "dutch": "de pauw",
+    "chinese": "孔雀",
+    "image": "pauw.svg"
+  },
+  {
+    "dutch": "kauwt",
+    "chinese": "嚼(hij kauwt = 他在嚼)",
+    "image": "kauwt.svg"
+  },
+  {
+    "dutch": "klaar",
+    "chinese": "好了、完成了、准备好了",
+    "image": "klaar.svg"
+  },
+  {
+    "dutch": "het hart",
+    "chinese": "心、爱心",
+    "image": "hart.svg"
+  },
+  {
+    "dutch": "heel stoer",
+    "chinese": "很酷、很勇敢",
+    "image": "stoer.svg"
+  },
+  {
+    "dutch": "het gras",
+    "chinese": "草",
+    "image": "gras.svg"
+  },
+  {
+    "dutch": "pijl en boog",
+    "chinese": "弓箭(de boog = 弓,de pijl = 箭)",
+    "image": "boog.svg"
+  },
+  {
+    "dutch": "de wolk",
+    "chinese": "云",
+    "image": "wolk.svg"
+  },
+  {
+    "dutch": "knipt",
+    "chinese": "剪(用剪刀剪)",
+    "image": "knipt.svg"
+  },
+  {
+    "dutch": "steelt een fiets",
+    "chinese": "偷一辆自行车(stelen = 偷)",
+    "image": "steelt.svg"
+  }
+]
